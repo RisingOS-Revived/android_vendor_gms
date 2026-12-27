@@ -111,6 +111,7 @@ PRODUCT_PACKAGES += \
 
 # system_ext/app
 PRODUCT_PACKAGES += \
+    libpowerstatshaldataprovider \
     EmergencyInfoGoogleNoUi \
     Flipendo
 

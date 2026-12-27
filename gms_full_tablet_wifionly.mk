@@ -133,6 +133,7 @@ PRODUCT_PACKAGES += \
 
 # system_ext/app
 PRODUCT_PACKAGES += \
+    libpowerstatshaldataprovider \
     CrossDeviceAccessServicePrimary \
     EmergencyInfoGoogleNoUi \
     Flipendo
